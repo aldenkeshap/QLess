@@ -1,0 +1,15 @@
+[package]
+name = "qless"
+version = "0.1.0"
+edition = "2024"
+
+[package.metadata.wasm-pack.profile.release]
+wasm-opt = false
+
+[dependencies]
+arrayvec = "0.7.6"
+bitarray = "0.10.0"
+wasm-bindgen = { version = "0.2.100" }
+
+[lib]
+crate-type = ["cdylib", "rlib"]
